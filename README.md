@@ -31,7 +31,6 @@ ztools-hello/
 | 名称 | ztools-hello |
 | 版本 | 26.314.0 |
 | 作者 | Yunser |
-| 主页 | https://app.yunser.com/ |
 
 ## 开发
 

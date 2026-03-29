@@ -6,7 +6,7 @@
   "main": "index.html",
   "logo": "logo.png",
   "author": "Yunser",
-  "homepage": "https://app.yunser.com/",
+  "homepage": "https://github.com/ztools-plugins/ztools-hello",
   "features": [
     {
       "code": "hello",
