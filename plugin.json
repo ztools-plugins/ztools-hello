@@ -1,0 +1,19 @@
+{
+  "name": "ztools-hello",
+  "title": "ZTools Hello Plugin",
+  "description": "A simple hello world plugin",
+  "version": "26.314.0",
+  "main": "index.html",
+  "logo": "logo.png",
+  "author": "Yunser",
+  "homepage": "https://app.yunser.com/",
+  "features": [
+    {
+      "code": "hello",
+      "explain": "Show hello world",
+      "cmds": [
+        "Hello zTools"
+      ]
+    }
+  ]
+}

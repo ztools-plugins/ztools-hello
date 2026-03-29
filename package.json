@@ -1,0 +1,11 @@
+{
+  "name": "ztools-hello-plugin",
+  "title": "ZTools Hello Plugin",
+  "version": "26.307.0",
+  "description": "A simple uTools plugin that shows hello world",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "MIT"
+}
